@@ -1,0 +1,253 @@
+{
+  "vehicles": [
+    {
+      "id": 1,
+      "name": "Mercedes-Benz S-Class",
+      "category": "luxury",
+      "categoryLabel": "Luxury Sedan",
+      "price": 450,
+      "priceUnit": "day",
+      "image": "https://images.unsplash.com/photo-1563720223523-ca1abffd7731?w=800&q=80",
+      "seats": 5,
+      "transmission": "Automatic",
+      "fuel": "Hybrid",
+      "mileage": "Unlimited",
+      "features": ["Panoramic Roof", "Massage Seats", "Burmester Sound", "Night Vision"],
+      "rating": 4.9,
+      "reviews": 124,
+      "featured": true,
+      "available": true
+    },
+    {
+      "id": 2,
+      "name": "Rolls-Royce Ghost",
+      "category": "ultra-luxury",
+      "categoryLabel": "Ultra Luxury",
+      "price": 1200,
+      "priceUnit": "day",
+      "image": "https://images.unsplash.com/photo-1631295868223-63265b40d9e4?w=800&q=80",
+      "seats": 5,
+      "transmission": "Automatic",
+      "fuel": "Petrol",
+      "mileage": "Unlimited",
+      "features": ["Starlight Roof", "Champagne Cooler", "Bespoke Interior", "Chauffeur Available"],
+      "rating": 5.0,
+      "reviews": 47,
+      "featured": true,
+      "available": true
+    },
+    {
+      "id": 3,
+      "name": "Lamborghini Urus",
+      "category": "sports-suv",
+      "categoryLabel": "Sports SUV",
+      "price": 950,
+      "priceUnit": "day",
+      "image": "https://images.unsplash.com/photo-1532581140115-3e355d1ed1de?w=800&q=80",
+      "seats": 5,
+      "transmission": "Automatic",
+      "fuel": "Petrol",
+      "mileage": "300 km",
+      "features": ["641 HP Engine", "Carbon Fiber Trim", "Sport Exhaust", "Alcantara Interior"],
+      "rating": 4.8,
+      "reviews": 89,
+      "featured": true,
+      "available": true
+    },
+    {
+      "id": 4,
+      "name": "Ferrari 488 GTB",
+      "category": "sports",
+      "categoryLabel": "Sports Car",
+      "price": 1500,
+      "priceUnit": "day",
+      "image": "https://images.unsplash.com/photo-1592198084033-aade902d1aae?w=800&q=80",
+      "seats": 2,
+      "transmission": "Dual-Clutch",
+      "fuel": "Petrol",
+      "mileage": "200 km",
+      "features": ["660 HP", "Carbon Ceramic Brakes", "Race Mode", "Scuderia Shields"],
+      "rating": 4.9,
+      "reviews": 62,
+      "featured": true,
+      "available": true
+    },
+    {
+      "id": 5,
+      "name": "Range Rover Autobiography",
+      "category": "suv",
+      "categoryLabel": "Luxury SUV",
+      "price": 380,
+      "priceUnit": "day",
+      "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=800&q=80",
+      "seats": 7,
+      "transmission": "Automatic",
+      "fuel": "Hybrid",
+      "mileage": "Unlimited",
+      "features": ["Terrain Response", "Meridian Sound", "Executive Rear Seats", "Air Suspension"],
+      "rating": 4.7,
+      "reviews": 156,
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": 6,
+      "name": "Bentley Continental GT",
+      "category": "grand-tourer",
+      "categoryLabel": "Grand Tourer",
+      "price": 1100,
+      "priceUnit": "day",
+      "image": "https://images.unsplash.com/photo-1621778047696-e6bd4cae89aa?w=800&q=80",
+      "seats": 4,
+      "transmission": "Automatic",
+      "fuel": "Petrol",
+      "mileage": "300 km",
+      "features": ["626 HP W12", "Naim Audio", "Rotating Display", "Diamond Quilted Leather"],
+      "rating": 4.9,
+      "reviews": 78,
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": 7,
+      "name": "Porsche 911 Turbo S",
+      "category": "sports",
+      "categoryLabel": "Sports Car",
+      "price": 800,
+      "priceUnit": "day",
+      "image": "https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?w=800&q=80",
+      "seats": 4,
+      "transmission": "PDK",
+      "fuel": "Petrol",
+      "mileage": "250 km",
+      "features": ["650 HP", "0-100 in 2.7s", "Sport Chrono", "PASM Suspension"],
+      "rating": 4.8,
+      "reviews": 93,
+      "featured": false,
+      "available": true
+    },
+    {
+      "id": 8,
+      "name": "BMW 7 Series",
+      "category": "luxury",
+      "categoryLabel": "Luxury Sedan",
+      "price": 320,
+      "priceUnit": "day",
+      "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800&q=80",
+      "seats": 5,
+      "transmission": "Automatic",
+      "fuel": "Hybrid",
+      "mileage": "Unlimited",
+      "features": ["Executive Lounge", "Curved Display", "Bowers & Wilkins", "Theater Screen"],
+      "rating": 4.6,
+      "reviews": 201,
+      "featured": false,
+      "available": true
+    }
+  ],
+  "categories": [
+    {
+      "id": "luxury",
+      "label": "Luxury Sedans",
+      "description": "Travel in refined elegance",
+      "icon": "crown",
+      "count": 2
+    },
+    {
+      "id": "sports",
+      "label": "Sports Cars",
+      "description": "Pure performance on demand",
+      "icon": "zap",
+      "count": 2
+    },
+    {
+      "id": "suv",
+      "label": "Luxury SUVs",
+      "description": "Command every road",
+      "icon": "shield",
+      "count": 1
+    },
+    {
+      "id": "ultra-luxury",
+      "label": "Ultra Luxury",
+      "description": "The pinnacle of automotive art",
+      "icon": "star",
+      "count": 1
+    },
+    {
+      "id": "sports-suv",
+      "label": "Sports SUVs",
+      "description": "Performance meets practicality",
+      "icon": "flame",
+      "count": 1
+    },
+    {
+      "id": "grand-tourer",
+      "label": "Grand Tourers",
+      "description": "Built for the open road",
+      "icon": "map",
+      "count": 1
+    }
+  ],
+  "gallery": [
+    {
+      "id": 1,
+      "image": "https://images.unsplash.com/photo-1517524285303-d6fc683dddf8?w=800&q=80",
+      "caption": "Fleet Detail"
+    },
+    {
+      "id": 2,
+      "image": "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?w=800&q=80",
+      "caption": "Coastal Drive"
+    },
+    {
+      "id": 3,
+      "image": "https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=800&q=80",
+      "caption": "Interior Luxury"
+    },
+    {
+      "id": 4,
+      "image": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=800&q=80",
+      "caption": "Night Drive"
+    },
+    {
+      "id": 5,
+      "image": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=800&q=80",
+      "caption": "Premium Finish"
+    },
+    {
+      "id": 6,
+      "image": "https://images.unsplash.com/photo-1493238792000-8113da705763?w=800&q=80",
+      "caption": "Mountain Roads"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Alexander Chen",
+      "title": "CEO, TechVision Corp",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&q=80",
+      "rating": 5,
+      "text": "Absolutely flawless experience. The Rolls-Royce Ghost was immaculate, and the concierge service was beyond anything I've experienced. This is the only car rental I'll ever use.",
+      "vehicle": "Rolls-Royce Ghost"
+    },
+    {
+      "id": 2,
+      "name": "Sophia Marchetti",
+      "title": "Fashion Director",
+      "avatar": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150&q=80",
+      "rating": 5,
+      "text": "The Ferrari was delivered to my hotel at exactly the time promised. Driving through the city in it was a dream. Every detail of the service was perfect.",
+      "vehicle": "Ferrari 488 GTB"
+    },
+    {
+      "id": 3,
+      "name": "James Whitmore",
+      "title": "Investment Banker",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&q=80",
+      "rating": 5,
+      "text": "I've rented from every premium service worldwide, and this stands alone. The Mercedes S-Class was pristine, the process seamless. True luxury from start to finish.",
+      "vehicle": "Mercedes-Benz S-Class"
+    }
+  ]
+}

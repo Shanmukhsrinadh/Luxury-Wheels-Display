@@ -4,6 +4,13 @@
 
 pnpm workspace monorepo using TypeScript. Each package manages its own dependencies.
 
+## Artifacts
+
+- **car-rental** (`artifacts/car-rental/`): Premium APEX MOTORS car rental website — single-page, dark luxury theme, scroll animations, vehicle data from JSON. Preview path: `/`
+  - Vehicle/category/gallery/testimonial data: `artifacts/car-rental/src/data/vehicles.json`
+  - Components: Navbar, Hero, Services, Categories, WhyUs, FeaturedVehicles, Gallery, Testimonials, Contact, Footer, FloatingWhatsApp
+  - Stack: React + Vite, Framer Motion, Tailwind CSS, shadcn/ui, lucide-react, react-icons
+
 ## Stack
 
 - **Monorepo tool**: pnpm workspaces
